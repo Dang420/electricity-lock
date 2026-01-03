@@ -1,0 +1,76 @@
+body {
+  background: #0a0a0a;
+  color: white;
+  font-family: "Inter", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.app-container {
+  text-align: center;
+  width: 350px;
+}
+
+/* The Animated Status Halo */
+.status-ring {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  margin: 0 auto 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 4px solid #00ff88; /* Green for Secure */
+  box-shadow: 0 0 20px #00ff88;
+  transition: all 0.5s ease;
+}
+
+.inner-circle h1 {
+  font-size: 2rem;
+  letter-spacing: 4px;
+  margin: 0;
+}
+
+.inner-circle p {
+  font-size: 0.8rem;
+  opacity: 0.6;
+}
+
+.threat-feed {
+  background: #1a1a1a;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 30px;
+}
+
+.threat-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+}
+
+.clear {
+  color: #00ff88;
+}
+
+/* The Panic Button */
+.panic-btn {
+  background: transparent;
+  border: 2px solid #ff3333;
+  color: #ff3333;
+  padding: 15px 30px;
+  border-radius: 50px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.panic-btn:active {
+  background: #ff3333;
+  color: white;
+  box-shadow: 0 0 30px #ff3333;
+}
